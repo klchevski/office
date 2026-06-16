@@ -1,3 +1,5 @@
 Tables = 20
 Chairs = 25
 Computers = 21
+
+total = 66
